@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="media/bakery-logo_c.png" alt="North Star Bakery logo featuring a brown loaf outline with wheat stalks">
+        <span class="brand-text">
+          <span class="brand-name">North Star Bakery</span>
+          <span class="brand-tagline">Warm, Handmade, Neighborhood Baking</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="section hero" aria-labelledby="welcome-heading">
+      <div class="hero-copy">
+        <h1 id="welcome-heading">Welcome to North Star Bakery</h1>
+        <p>Every morning before sunrise, our bakers shape and bake small-batch sourdough, flaky morning pastries, and custom celebration cakes right here in the neighborhood. Whether you are grabbing a warm loaf on your commute or planning a family gathering, we are glad you stopped by.</p>
+        <div class="btn-row">
+          <a class="btn" href="products.html">Browse Our Menu</a>
+          <a class="btn btn-secondary" href="contact.html">Request a Pre-Order</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="media/bakery-storefront_c.png" alt="North Star Bakery street-front display window filled with rustic loaves, pastries, and cupcakes behind a dark green wooden frame">
+      </div>
+    </section>
+
+    <section class="section audio-box" aria-labelledby="audio-welcome-heading">
+      <h2 id="audio-welcome-heading">A Quick Welcome From Our Bakers</h2>
+      <p>Press play to hear a short welcome message from the North Star Bakery team about what is fresh out of the oven today.</p>
+      <audio controls>
+        <source src="media/bakery-welcome_c.mp3" type="audio/mpeg">
+        Your browser does not support the HTML audio player. You can download our welcome message directly at <a href="media/bakery-welcome_c.mp3">bakery-welcome_c.mp3</a> or visit our bakery in person to say hello.
+      </audio>
+    </section>
+
+    <section class="section" aria-labelledby="known-for-heading">
+      <h2 id="known-for-heading">What We Are Known For</h2>
+      <div class="flex-grid">
+        <article class="feature-card">
+          <h3>Naturally Leavened Breads</h3>
+          <p>Slow-fermented 24-hour sourdough, seeded rye, and crusty country boules baked on stone hearths every morning.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Handmade Morning Pastries</h3>
+          <p>Cultured butter croissants, cardamom morning buns, and small-batch cookies pulled warm from the oven before 7:00 AM.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Easy Neighborhood Pre-Orders</h3>
+          <p>Reserve your favorite loaves or inquire about custom event cakes ahead of time on our <a href="contact.html">Contact &amp; Pre-Orders page</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section card-panel" aria-labelledby="featured-heading">
+      <div class="featured-layout">
+        <div>
+          <h2 id="featured-heading">Featured Item of the Week: Pastry Case Assortment</h2>
+          <p>This week we are highlighting our seasonal cookie and pastry tray, featuring brown-butter chocolate chunk cookies, spiced almond shortbread, and frosted lemon rounds made for sharing at the office or weekend brunch.</p>
+          <p><a class="btn" href="products.html">Explore Full Menu &amp; Pricing</a></p>
+        </div>
+        <div>
+          <picture>
+            <source media="(min-width: 768px)" srcset="media/bakery-feature-large_c.png">
+            <img src="media/bakery-feature-small_c.png" alt="Wooden display trays inside North Star Bakery stocked with handmade chocolate chunk cookies, almond shortbread, and glazed pastries">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section card-panel" aria-labelledby="hours-snippet-heading">
+      <h2 id="hours-snippet-heading">Hours &amp; Location</h2>
+      <div class="flex-grid">
+        <div>
+          <p><strong>Address:</strong> 418 North Cedar Avenue, Suite B, Maplewood, CO 80903</p>
+          <p><strong>Phone:</strong> (555) 234-8910</p>
+          <p>Need a larger order for a meeting or family event? <a href="contact.html">Submit a pre-order request here</a>.</p>
+        </div>
+        <div>
+          <ul class="hours-list">
+            <li><strong>Tuesday to Friday:</strong> 6:30 AM to 5:30 PM</li>
+            <li><strong>Saturday:</strong> 7:00 AM to 4:00 PM</li>
+            <li><strong>Sunday:</strong> 8:00 AM to 2:00 PM</li>
+            <li><strong>Monday:</strong> Closed (starter prep &amp; milling day)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+      <p>418 North Cedar Avenue, Suite B, Maplewood, CO 80903 | (555) 234-8910 | hello@northstarbakery.local</p>
+    </div>
+  </footer>
+</body>
+</html>

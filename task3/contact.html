@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact &amp; Pre-Orders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="media/bakery-logo_c.png" alt="North Star Bakery logo featuring a brown loaf outline with wheat stalks">
+        <span class="brand-text">
+          <span class="brand-name">North Star Bakery</span>
+          <span class="brand-tagline">Warm, Handmade, Neighborhood Baking</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" aria-current="page">Contact &amp; Pre-Orders</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="section" aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Contact &amp; Pre-Order Requests</h1>
+      <p>Use the form below to reserve fresh loaves for pickup, ask about custom celebration cakes, or send us a general question. Please allow at least 48 hours notice for custom cake requests.</p>
+    </section>
+
+    <div class="contact-layout">
+      <section class="card-panel contact-form-col" aria-labelledby="form-heading">
+        <h2 id="form-heading">Inquiry &amp; Pre-Order Form</h2>
+        <div id="prefill-banner" class="prefill-banner" hidden></div>
+        <div id="form-status" class="form-status" role="alert" aria-live="assertive"></div>
+
+        <form id="preorder-form" action="#" method="post">
+          <fieldset>
+            <legend>Your Contact Information</legend>
+            <div class="form-group">
+              <label for="customer-name">Full Name (required)</label>
+              <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="Jordan Taylor" aria-describedby="error-customer-name">
+              <span class="field-error" id="error-customer-name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-email">Email Address (required)</label>
+              <input type="email" id="customer-email" name="customer_email" required placeholder="jordan@example.com" aria-describedby="error-customer-email">
+              <span class="field-error" id="error-customer-email" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-phone">Phone Number (optional, format 555-123-4567)</label>
+              <input type="tel" id="customer-phone" name="customer_phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="555-234-8910" aria-describedby="error-customer-phone">
+              <span class="field-error" id="error-customer-phone" role="alert"></span>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Order &amp; Inquiry Details</legend>
+            <div class="form-group">
+              <label for="request-type">Request Type (required)</label>
+              <select id="request-type" name="request_type" required aria-describedby="error-request-type">
+                <option value="">-- Please choose an option --</option>
+                <option value="pre-order">Daily Bread or Pastry Pre-Order</option>
+                <option value="custom-cake">Custom Cake Inquiry</option>
+                <option value="event-catering">Event or Office Catering</option>
+                <option value="general-question">General Question</option>
+              </select>
+              <span class="field-error" id="error-request-type" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-date">Preferred Pickup Date (required)</label>
+              <input type="date" id="pickup-date" name="pickup_date" required aria-describedby="error-pickup-date">
+              <span class="field-error" id="error-pickup-date" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="item-details">Item Details &amp; Quantities (required)</label>
+              <textarea id="item-details" name="item_details" rows="4" required minlength="10" placeholder="Example: 2 Signature Country Sourdough loaves and 6 Cardamom Morning Buns" aria-describedby="error-item-details"></textarea>
+              <span class="field-error" id="error-item-details" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="allergy-notes">Allergy Notes (if applicable)</label>
+              <textarea id="allergy-notes" name="allergy_notes" rows="3" placeholder="Let us know about nut, dairy, sesame, or other food allergies."></textarea>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn">Submit Request</button>
+        </form>
+      </section>
+
+      <aside class="card-panel contact-info-col" aria-labelledby="visit-heading">
+        <h2 id="visit-heading">Visit the Bakery</h2>
+        <p><strong>Location:</strong><br>418 North Cedar Avenue, Suite B<br>Maplewood, CO 80903</p>
+        <p><strong>Phone:</strong> (555) 234-8910</p>
+        <p><strong>Email:</strong> hello@northstarbakery.local</p>
+        <h3>Hours of Operation</h3>
+        <ul class="hours-list">
+          <li><strong>Tuesday to Friday:</strong> 6:30 AM to 5:30 PM</li>
+          <li><strong>Saturday:</strong> 7:00 AM to 4:00 PM</li>
+          <li><strong>Sunday:</strong> 8:00 AM to 2:00 PM</li>
+          <li><strong>Monday:</strong> Closed</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+      <p>418 North Cedar Avenue, Suite B, Maplewood, CO 80903 | (555) 234-8910 | hello@northstarbakery.local</p>
+    </div>
+  </footer>
+</body>
+</html>
